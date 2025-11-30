@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Diksha Thapa- Portfolio</title>
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+	<!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+<body>
+	
+	<!-- Scroll Progress Bar -->
+	<div id="progress-container">
+		<div id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+	</div>
+
+	<!-- Header Section -->
+	<header id="hero" class="site-hero" role="banner">
+		<video id="video-background" autoplay muted loop playsinline preload="metadata">
+            <source src="./video\background_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+        </video>
+
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+        	<!-- <div class="nav-left"> -->
+                <a class="logo" href="#hero">Diksha Thapa</a>
+            <!-- </div> -->
+
+        	<ul class="nav-links" id="nav-links" aria-expanded="false">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="menu-button"
+              class="menu-toggle"
+              aria-controls="nav-links"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="icon" aria-hidden="true">☰</span>
+            </button>
+        </nav>
+
+        <div class="hero-content" role="region" aria-label="Introduction">
+            <h1 class="hero-title typing">Hello! It's me, Diksha Thapa.</h1>
+            <p class="hero-sub">Frontend Developer & UI enthusiast</p>
+            <img src="image/myself2.jpg" class="profile-img" alt="Profile">
+            <div class="hero-cta">
+                <a class="btn primary" href="#projects">See Projects</a>
+                <a class="btn outline" href="#contact">Contact Me</a>
+            </div>
+        </div>
+	</header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section about" aria-labelledby="about-heading">
+    		<h2 id="about-heading">About Me</h2>
+    		<p>
+                I am a web designer and frontend developer with a focus on modern, responsive interfaces using HTML5, CSS3 (Flexbox & Grid), and vanilla JavaScript. I build accessible, performant websites and interactive UI components.
+            </p>
+	   </section>
+
+	   <!-- Skills -->
+	   <section id="skills" class="section skills" aria-labelledby="skills-heading">
+		  <h2 id="skills-heading">Skills</h2>
+            <div class="skills-container" role="list" aria-label="Skills list">
+                <button class="skill-box" data-skill="HTML" type="button">HTML</button>
+                <button class="skill-box" data-skill="CSS" type="button">CSS</button>
+                <button class="skill-box" data-skill="JavaScript" type="button">JavaScript</button>
+                <button class="skill-box" ta-skill="SQL" type="button">SQL</button>
+            </div>
+	   </section>
+
+	   <!-- Projects -->
+	   <section id="projects" class="section projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+
+       <div class="projects-grid">
+            <div class="project-card">
+                <img src="./image/fashion.jpg">
+                <h3>Clothing Website</h3>
+                <p>A clean and modern fashion e-commerce page featuring a minimal header, centered title, and a stylish product grid showcasing new arrivals. Designed with a premium and elegant aesthetic using HTML and CSS.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="./image/magazine_design.png">
+                <h3>Magazine Design</h3>
+                <p>A magazine-style collage created using HTML and CSS, featuring bold images, clean layout design, and modern typography.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="./image/tictactoe.jpg">
+                <h3>Tic Tac Toe</h3>
+                <p>A simple and interactive Tic-Tac-Toe game built with HTML, CSS, and JavaScript. It features smooth gameplay, win-detection logic, and a responsive layout for desktop and mobile.</p>
+            </div>
+        </div>
+        </section>
+
+	   <!-- Contact Section -->
+	   <section id="contact" class="section contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+
+        <div class="contact-cards">
+            <p>
+                <i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailtodiksha480@gmail.com">dikshat480@gmail.com</a>
+            </p>
+            <p>
+                <i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+977 9807345557">+977 9807345557</a>
+            </p>
+            <p>
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Kathmandu, Nepal
+            </p>
+        </div>
+
+        <form id="contact-form-id" class="contact-form" novalidate>
+            <label for="name" class="form-label">Name: </label>
+            <input type="name" name="name" id="name" placeholder="Enter your name" required>
+
+            <label for="email" class="form-label">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+            <button type="submit" class="btn primary">Send Message</button>
+            
+            <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+        </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <p>&copy; <span id="year"></span> Diksha Thapa — All rights reserved.</p>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
